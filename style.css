@@ -1,0 +1,257 @@
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(120deg, #101d35, #1e3a5f);
+    color: white;
+    padding: 45px 8%;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+/* SEARCH AND RESULTS */
+
+.search-section,
+.results-section {
+    background: white;
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+.search-section h2,
+.results-section h2 {
+    font-size: 23px;
+    color: #14243a;
+    margin-bottom: 12px;
+}
+
+.search-section p {
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+/* SEARCH INPUT */
+
+#searchInput {
+    width: 100%;
+    padding: 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 16px;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+/* CLEAR SEARCH BUTTON */
+
+#clearBtn {
+    padding: 12px 22px;
+    margin-bottom: 18px;
+    background: #e2e8f0;
+    color: #1e293b;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+#clearBtn:hover {
+    background: #cbd5e1;
+    transform: translateY(-1px);
+}
+
+/* FILTERS */
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* DATA STATUS */
+
+#dataStatus {
+    margin-top: 18px;
+    color: #15803d;
+    font-size: 14px;
+}
+
+/* COMPANY CARDS */
+
+.company-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 18px 0;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+.company-card:hover {
+    transform: translateY(-3px);
+    border-color: #93c5fd;
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+}
+
+.company-card h3 {
+    color: #172554;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.company-card p {
+    color: #475569;
+    font-size: 14px;
+    margin: 9px 0;
+}
+
+/* RESULT COUNT */
+
+#resultCount {
+    color: #64748b;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* PAGINATION */
+
+#pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+#pagination button {
+    padding: 11px 22px;
+    background: #1e40af;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+#pagination button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+#pagination button:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+#pageInfo {
+    font-weight: 600;
+    color: #334155;
+}
+
+/* NO RESULTS MESSAGE */
+
+#results > p {
+    color: #64748b;
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 30px 22px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        margin: 22px auto;
+    }
+
+    .search-section,
+    .results-section {
+        padding: 20px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .company-card {
+        padding: 18px;
+    }
+
+    .company-card h3 {
+        font-size: 18px;
+    }
+
+    #pagination {
+        gap: 9px;
+    }
+
+    #pagination button {
+        padding: 10px 14px;
+    }
+
+    #clearBtn {
+        width: 100%;
+    }
+}
